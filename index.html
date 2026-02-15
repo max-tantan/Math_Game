@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Math Speed Challenge</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+
+  <h1>Math Speed Challenge</h1>
+
+  <!-- MODE SELECT -->
+  <div class="controls">
+    <button onclick="startGame('normal')">Normal</button>
+    <button onclick="startGame('einstein')">Einstein</button>
+  </div>
+
+  <!-- SCORE -->
+  <div class="info">
+    <span>Score: <b id="score">0</b></span>
+    <span>High: <b id="high">0</b></span>
+  </div>
+
+  <!-- TIMER BAR -->
+  <div class="progress">
+    <div id="bar" class="bar"></div>
+  </div>
+
+  <!-- QUESTION -->
+  <h2 id="question">Pilih mode untuk mulai</h2>
+
+  <!-- INPUT -->
+  <input 
+    id="answer" 
+    type="number" 
+    placeholder="Ketik jawaban lalu tekan Enter..." 
+    disabled
+  />
+
+  <button class="submit" onclick="checkAnswer()">
+    Submit
+  </button>
+
+  <!-- FEEDBACK -->
+  <p id="result"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
